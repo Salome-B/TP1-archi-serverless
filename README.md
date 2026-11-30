@@ -70,7 +70,7 @@ Rôle : lire le contenu du message et l'écrire dans la table sous forme d'entit
 ## Structure du projet
 
 ```
-archi-serverless/
+TP1-archi-serverless/
 ├── src/functions/
 │   ├── httpIngest.ts            # Fonction 1 : HTTP -> Queue
 │   └── queueToTable.ts          # Fonction 2 : Queue -> Table
@@ -104,8 +104,8 @@ Azurite est inclus dans les dépendances de développement : pas besoin de l'ins
 ### 1. Installer et configurer
 
 ```bash
-git clone <url-du-depot>
-cd archi-serverless
+git clone https://github.com/Salome-B/TP1-archi-serverless.git
+cd TP1-archi-serverless
 npm install
 cp local.settings.example.json local.settings.json      # PowerShell : Copy-Item local.settings.example.json local.settings.json
 ```
