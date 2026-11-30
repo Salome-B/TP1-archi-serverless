@@ -1,0 +1,27 @@
+{
+  "name": "archi-serverless",
+  "version": "1.0.0",
+  "description": "Architecture serverless Azure Functions : HTTP -> Queue Storage -> Table Storage (exécution locale avec Azurite)",
+  "main": "dist/src/functions/*.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "clean": "rimraf dist",
+    "prestart": "npm run clean && npm run build",
+    "start": "func start",
+    "azurite": "azurite --silent --location .azurite --debug .azurite/debug.log",
+    "show:data": "node scripts/show-data.js",
+    "test": "echo \"No tests yet...\""
+  },
+  "dependencies": {
+    "@azure/functions": "^4.0.0"
+  },
+  "devDependencies": {
+    "@azure/data-tables": "^13.3.2",
+    "@azure/storage-queue": "^12.32.0",
+    "@types/node": "18.x",
+    "azurite": "^3.38.0",
+    "rimraf": "^5.0.0",
+    "typescript": "^5.0.0"
+  }
+}
